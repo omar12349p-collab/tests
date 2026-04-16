@@ -1,0 +1,178 @@
+*{
+    padding: 0;
+    border: 0;
+    margin: 0;
+}
+.home{
+    width: 100%; 
+    height: 100vh;
+    background-image: url("../imags/bg.jpeg");
+    background-position: center;
+    background-size: cover;
+}
+
+nav{
+    width: 100%;
+    height: 90px;
+background-color: rgba(0, 0, 0, 0);
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo{
+    width: 70px;
+    height: 70px;
+    background-color: rgba(219, 8, 8, 0);
+    display: flex;
+    justify-content: first baseline;
+    align-items: center;
+}
+
+.links{
+    height: 70px;
+    width: 40%;
+    background-color: rgba(133, 223, 7, 0);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo h2{ 
+    color: #8c5668;
+    font-size: 40px;
+    font-weight: 500;
+}
+.links a{
+    text-decoration: none;
+    color: #0f0309;
+    font-size: 27px;
+    font-weight: 500;
+
+}
+.link{
+    width: 140px;
+    height: 55px;
+    background-color: rgba(1, 0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: #110101  4px solid; 
+    transition-duration: 0.5s;
+}
+
+.link :hover{
+    width: 150px;
+    height: 55px;
+    background-color:  #ac103c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: #110206  4px solid; 
+    transition-duration: 0.5s;
+} 
+.link :hover a{ 
+    color: #131c1c;
+    
+}
+
+.main{
+    width: 100%;
+    height: 686px;
+    background: rgba(0, 153, 204, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.main h1{
+    font-size: 90px;
+    font-weight: 600;
+    color:#8b6773 ;
+    letter-spacing: 5px;
+}
+.main h3{
+    font-size: 25px;
+    font-weight: 400;
+    color:#8b6773 ;
+    letter-spacing: 5px;
+    margin-top: 20px;
+}
+
+.line{
+    width: 150px;
+    height: 4px;
+    background-color: rgb(98, 6, 58);
+    margin-top: 15px;
+}
+/* Table styling */
+table {
+    width: 80%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: white;
+}
+th, td {
+    padding: 10px;
+    border: 1px solid #110101;
+    text-align: center;
+}
+th {
+    background-color: #110101;
+    color: white;
+}
+
+/* Form styling */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+}
+input, textarea {
+    padding: 10px;
+    border: 2px solid #110101;
+    border-radius: 5px;
+}
+button {
+    padding: 10px;
+    background-color: #110101;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ac103c;
+    transition: 0.5s;
+}
+/* Tablet and Mobile adjustments */
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* Small Phone adjustments */
+@media (max-width: 480px) {
+    .links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .main h1 {
+        font-size: 1.8rem;
+    }
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
